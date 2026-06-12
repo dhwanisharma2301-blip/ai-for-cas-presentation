@@ -170,6 +170,14 @@
   .slider::-webkit-slider-thumb:hover{transform:scale(1.18)}
   .slider::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#fff;border:3px solid var(--accent);cursor:pointer}
 
+  /* chapter dividers — massive section headings */
+  .slide.divider{justify-content:center}
+  .slide.divider h1{font-size:clamp(56px,11.5vw,160px);line-height:1.0;letter-spacing:-2.5px}
+  .slide.divider .lead{margin-top:20px;color:#c2cad8}
+  .slide.divider .kicker,.slide.divider h1,.slide.divider .lead{position:relative;z-index:1}
+  .ghost{position:absolute;top:50%;left:50%;transform:translate(-50%,-52%);z-index:0;
+    font-family:var(--display);font-weight:800;font-size:46vw;line-height:1;color:#fff;opacity:.04;pointer-events:none;user-select:none}
+
   @media (prefers-reduced-motion:reduce){
     .orb,.grad,.logo,.free,.big-num,.race .L{animation:none!important}
   }
@@ -190,6 +198,14 @@
     <h1 class="frag">Harnessing AI in Your Practice<br><span class="grad">Smartly &amp; Securely</span></h1>
     <p class="lead frag mt">AI features · agents &amp; chatbots · OCR · prompt engineering · and keeping your data safe — with live examples.</p>
     <div class="frag mt"><span class="pill">🤖 AI agents</span><span class="pill">👁️ OCR</span><span class="pill">🔒 Data security</span><span class="pill">⚙️ Build your own</span></div>
+  </section>
+
+  <!-- DIVIDER 01 -->
+  <section class="slide divider center" data-notes="Chapter break. Pause, let it land. Say only: 'First — why should a busy CA care about this at all?'">
+    <div class="ghost" aria-hidden="true">1</div>
+    <div class="kicker frag">Chapter 01</div>
+    <h1 class="frag">Why AI?</h1>
+    <p class="lead frag">The case for changing how you work</p>
   </section>
 
   <!-- 2 POLL -->
@@ -230,6 +246,14 @@
     </div>
   </section>
 
+  <!-- DIVIDER 02 -->
+  <section class="slide divider center" data-notes="Chapter break. 'Before the apps — what is this technology actually capable of?'">
+    <div class="ghost" aria-hidden="true">2</div>
+    <div class="kicker frag">Chapter 02</div>
+    <h1 class="frag">What AI Can Do</h1>
+    <p class="lead frag">The six abilities behind every tool</p>
+  </section>
+
   <!-- FEATURES OF AI -->
   <section class="slide" data-notes="Set the tech foundation. 'Before tools, understand what AI can actually DO. Everything you'll see today is built on these six abilities.' Point to each. This frames you as someone who understands the technology, not just the apps.">
     <div class="kicker frag">What the technology actually does</div>
@@ -243,6 +267,14 @@
       <div class="card frag"><span class="ic">🤖</span><h4>Acts as an agent</h4><p>Follows your instructions, consistently, every time.</p></div>
     </div>
     <p class="frag tiny mt">Every tool and chatbot today is just these six abilities, packaged differently.</p>
+  </section>
+
+  <!-- DIVIDER 03 -->
+  <section class="slide divider center" data-notes="Chapter break. 'Now — the four tools you can open today, and OCR to read your documents.'">
+    <div class="ghost" aria-hidden="true">3</div>
+    <div class="kicker frag">Chapter 03</div>
+    <h1 class="frag">The Tools</h1>
+    <p class="lead frag">Four to open today — plus OCR for your documents</p>
   </section>
 
   <!-- 5 THE TOOLKIT -->
@@ -337,6 +369,14 @@
     </ul>
   </section>
 
+  <!-- DIVIDER 04 -->
+  <section class="slide divider center" data-notes="Chapter break. 'The single skill that decides whether AI gives you gold or garbage.'">
+    <div class="ghost" aria-hidden="true">4</div>
+    <div class="kicker frag">Chapter 04</div>
+    <h1 class="frag">Prompt Engineering</h1>
+    <p class="lead frag">The one skill that 10×'s every answer</p>
+  </section>
+
   <!-- 11 RACE FRAMEWORK -->
   <section class="slide" data-notes="The ONE skill. Whatever tool you open, the quality depends on how you ASK. Teach R-A-C-E — and tell them it's the same skill they use to brief an article. Have them repeat it.">
     <div class="kicker frag">Prompt engineering · the one skill that changes everything</div>
@@ -362,6 +402,14 @@
         <div class="bubble you" style="max-width:100%;margin-top:10px">As a CFO, write 3 bullets on why Q1 sales missed budget by 12%, for the board, formal tone, ₹ in cr.</div>
         <p class="tiny mt">→ Ready to paste into the deck.</p></div>
     </div>
+  </section>
+
+  <!-- DIVIDER 05 -->
+  <section class="slide divider center" data-notes="Chapter break. The serious one. 'This is the part that protects your licence — and then how to take your first step.'">
+    <div class="ghost" aria-hidden="true">5</div>
+    <div class="kicker frag">Chapter 05</div>
+    <h1 class="frag">Stay Safe &amp; Start</h1>
+    <p class="lead frag">Protect your data — then take the first step</p>
   </section>
 
   <!-- 13 GUARDRAILS -->
@@ -399,6 +447,14 @@
       <div class="row frag"><div class="n"></div><div class="t"><b>Type one R.A.C.E. prompt</b><p>Try: "As a CA, explain [topic] to a client in 3 simple lines."</p></div></div>
       <div class="row frag"><div class="n"></div><div class="t"><b>Edit, don't copy blindly</b><p>Read it, fix it, make it yours. That's the whole habit.</p></div></div>
     </div>
+  </section>
+
+  <!-- DIVIDER 06 -->
+  <section class="slide divider center" data-notes="Chapter break. The exciting turn. 'Now the fun part — turning a chatbot into YOUR own agent that works while you sleep.'">
+    <div class="ghost" aria-hidden="true">6</div>
+    <div class="kicker frag">Chapter 06</div>
+    <h1 class="frag">Build Your Own AI</h1>
+    <p class="lead frag">Turn a chatbot into your personal agent</p>
   </section>
 
   <!-- LEVEL UP: CONCEPT -->
@@ -479,6 +535,14 @@
     </div>
   </section>
 
+  <!-- DIVIDER 07 -->
+  <section class="slide divider center" data-notes="Chapter break — your moment. Slow down, smile. 'And this is what we built — everything you just saw, made secure and effortless.'">
+    <div class="ghost" aria-hidden="true">7</div>
+    <div class="kicker frag">Chapter 07</div>
+    <h1 class="frag">Our Product</h1>
+    <p class="lead frag">Everything today — productised and secured</p>
+  </section>
+
   <!-- PRODUCT: INTERVIEW BOT -->
   <section class="slide" data-notes="YOUR product — speak with pride and ownership. This is everything from today, productised and made secure. REPLACE [Product Name], the tagline, and the three feature lines with your real details before presenting. Tie it back to the 4 security layers: 'You don't have to manage layers 1-4 — we built that in.'">
     <div class="kicker frag">Built by us · for you</div>
@@ -494,6 +558,14 @@
       <p>Your data stays in your control — encrypted, India-hosted, and <b>never used to train public models.</b> The four security layers — handled for you.</p>
     </div>
     <p class="frag tiny mt">[ Replace the name, tagline &amp; the three feature lines with your real product details. ]</p>
+  </section>
+
+  <!-- DIVIDER 08 -->
+  <section class="slide divider center" data-notes="Final chapter. 'Let's bring it home — the payoff, your prompt pack, and one promise to leave you with.'">
+    <div class="ghost" aria-hidden="true">8</div>
+    <div class="kicker frag">Chapter 08</div>
+    <h1 class="frag">Take It Home</h1>
+    <p class="lead frag">The payoff, your prompt pack, and one promise</p>
   </section>
 
   <!-- 15 RECAP / PAYOFF (interactive) -->
