@@ -9,10 +9,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg0:#080a0f; --bg1:#0d1119; --ink:#f2f5fa; --muted:#9aa6bd;
-    --accent:#5b8def; --accent2:#7aa7f5; --accent3:#3ecf8e; --warn:#e0a93b;
-    --card:rgba(255,255,255,.035); --line:rgba(255,255,255,.09);
-    --glass:rgba(20,26,40,.6);
+    --bg0:#0a0b0e; --bg1:#13151a; --ink:#f4f6f8; --muted:#98a1b2;
+    --accent:#4ea8e0; --accent2:#79c4ec; --accent3:#3ecf8e; --warn:#e0a93b;
+    --card:rgba(255,255,255,.035); --line:rgba(255,255,255,.085);
+    --glass:rgba(23,26,33,.62);
     --font:'Inter','Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
     --display:'Sora','Segoe UI',system-ui,sans-serif;
   }
@@ -30,8 +30,8 @@
     background:radial-gradient(120% 80% at 50% -10%,transparent 60%,rgba(0,0,0,.35) 100%)}
 
   .orb{position:fixed;border-radius:50%;filter:blur(120px);opacity:.16;z-index:0;animation:float 34s ease-in-out infinite;will-change:transform}
-  .orb.a{width:620px;height:620px;background:#3b6fd4;top:-220px;left:-160px}
-  .orb.b{width:520px;height:520px;background:#3a5a9c;bottom:-200px;right:-140px;animation-delay:-15s}
+  .orb.a{width:620px;height:620px;background:#33414f;top:-220px;left:-160px}
+  .orb.b{width:520px;height:520px;background:#2c3a4a;bottom:-200px;right:-140px;animation-delay:-15s}
   @keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(30px,-22px) scale(1.06)}}
 
   .deck{position:relative;z-index:2;height:100vh;width:100vw}
@@ -186,10 +186,10 @@
 
   <!-- 1 TITLE -->
   <section class="slide" data-notes="Welcome warmly. 'Good morning. In the next 40 minutes I'll show you 4 simple, free AI tools you can open on your phone or laptop today — and exactly what to type into them to make your work life easier. No coding, no jargon. You watch, you note down, you use it Monday.' NOTE: there are NO live demos — every example is printed on the slide. You simply read the conversation on screen and explain it.">
-    <div class="kicker frag">Conference Session · 40 min · No tech background needed</div>
-    <h1 class="frag">4 Free AI Tools <br>That Make a <span class="grad">CA's Life Easier</span></h1>
-    <p class="lead frag mt">See exactly what to open, what to type, and what you get back — with real examples on screen.</p>
-    <div class="frag mt"><span class="pill">🆓 All free to start</span><span class="pill">📱 Works on your phone</span><span class="pill">✍️ Copy these prompts</span></div>
+    <div class="kicker frag">Conference Keynote · Practical AI for Finance Professionals</div>
+    <h1 class="frag">Harnessing AI in Your Practice<br><span class="grad">Smartly &amp; Securely</span></h1>
+    <p class="lead frag mt">AI features · agents &amp; chatbots · OCR · prompt engineering · and keeping your data safe — with live examples.</p>
+    <div class="frag mt"><span class="pill">🤖 AI agents</span><span class="pill">👁️ OCR</span><span class="pill">🔒 Data security</span><span class="pill">⚙️ Build your own</span></div>
   </section>
 
   <!-- 2 POLL -->
@@ -230,6 +230,21 @@
     </div>
   </section>
 
+  <!-- FEATURES OF AI -->
+  <section class="slide" data-notes="Set the tech foundation. 'Before tools, understand what AI can actually DO. Everything you'll see today is built on these six abilities.' Point to each. This frames you as someone who understands the technology, not just the apps.">
+    <div class="kicker frag">What the technology actually does</div>
+    <h2 class="frag">6 things <span class="grad">today's AI</span> does well</h2>
+    <div class="grid g3 mt">
+      <div class="card frag"><span class="ic">🗣️</span><h4>Understands language</h4><p>Reads and writes like a person — in plain English or Hindi.</p></div>
+      <div class="card frag"><span class="ic">📝</span><h4>Summarises</h4><p>Long documents → the key points in seconds.</p></div>
+      <div class="card frag"><span class="ic">👁️</span><h4>Reads images (OCR)</h4><p>Paper, PDFs, photos → structured data.</p></div>
+      <div class="card frag"><span class="ic">📊</span><h4>Analyses</h4><p>Spots patterns, computes, and explains numbers.</p></div>
+      <div class="card frag"><span class="ic">✍️</span><h4>Generates</h4><p>Drafts emails, reports, replies — first cut done.</p></div>
+      <div class="card frag"><span class="ic">🤖</span><h4>Acts as an agent</h4><p>Follows your instructions, consistently, every time.</p></div>
+    </div>
+    <p class="frag tiny mt">Every tool and chatbot today is just these six abilities, packaged differently.</p>
+  </section>
+
   <!-- 5 THE TOOLKIT -->
   <section class="slide" data-notes="Introduce the 4 tools as a 'toolkit'. Key message: you don't need all of them — each one has a JOB. We'll look at each with a real example. Tell them: 'Don't write yet — just listen; the how-to-start steps come near the end.'">
     <div class="kicker frag">Your toolkit</div>
@@ -268,6 +283,21 @@
     <p class="frag tiny mt">Reverse trick: paste a scary inherited formula → "explain this like I'm new."</p>
   </section>
 
+  <!-- OCR -->
+  <section class="slide" data-notes="OCR = the biggest time-saver for finance. 'Stop typing invoices by hand.' Read the on-screen exchange: upload a photo/PDF of a bill, ask for a table, get clean data ready for Excel/Tally. Use cases: invoices, receipts, bank statements, contracts. Caveat hard: ALWAYS verify totals and tax against the source — OCR can misread a digit.">
+    <div class="toolbar frag"><div class="logo" style="background:#3b3f4a">👁️</div><div class="meta"><b>OCR — reading documents</b><span>ChatGPT &amp; Copilot can read images / PDFs</span></div></div>
+    <h2 class="frag">Scanned bill → <span class="grad">structured data</span>, no typing</h2>
+    <div class="chat">
+      <div class="bubble you frag"><div class="who">You upload a photo of an invoice and ask</div>Read this invoice and give me a table: vendor, invoice no, date, taxable value, GST, total.</div>
+      <div class="bubble ai frag"><div class="who">AI replies</div>
+        <ul><li><b>Vendor:</b> ABC Traders Pvt Ltd</li>
+        <li><b>Invoice no / date:</b> INV-4471 · 12-May-2026</li>
+        <li><b>Taxable value:</b> ₹50,000 &nbsp;|&nbsp; <b>GST 18%:</b> ₹9,000 &nbsp;|&nbsp; <b>Total:</b> ₹59,000</li></ul>
+        Want this for 50 invoices at once? Upload them together and I'll return one table.</div>
+    </div>
+    <p class="frag tiny mt">Invoices, receipts, bank statements, contracts → Excel/Tally. <b>Always verify totals &amp; tax against the original.</b></p>
+  </section>
+
   <!-- 8 TOOL 3: PERPLEXITY -->
   <section class="slide" data-notes="TOOL 3. The difference from ChatGPT: Perplexity SHOWS you its sources with links, so you can verify. Best for: 'what's the latest rate / rule / deadline' type questions where you must be current and right. Caution them: still click the source and confirm — never quote AI on a provision without checking.">
     <div class="toolbar frag"><div class="logo" style="background:#20b8cd">🔎</div><div class="meta"><b>Perplexity</b><span>perplexity.ai — research with sources</span></div><span class="free">FREE</span></div>
@@ -301,6 +331,7 @@
     <ul class="clean">
       <li class="frag"><b>Draft / explain / analyse anything</b> → ChatGPT</li>
       <li class="frag"><b>Excel formula, Word doc, Outlook email</b> → Microsoft Copilot</li>
+      <li class="frag"><b>Read a scanned bill / PDF into data</b> → ChatGPT or Copilot (OCR)</li>
       <li class="frag"><b>Look something up & need sources</b> → Perplexity</li>
       <li class="frag"><b>Summarise / question YOUR own document</b> → NotebookLM</li>
     </ul>
@@ -308,8 +339,8 @@
 
   <!-- 11 RACE FRAMEWORK -->
   <section class="slide" data-notes="The ONE skill. Whatever tool you open, the quality depends on how you ASK. Teach R-A-C-E — and tell them it's the same skill they use to brief an article. Have them repeat it.">
-    <div class="kicker frag">The one skill that changes everything</div>
-    <h2 class="frag">Ask AI like you brief a junior: <span class="grad">R.A.C.E.</span></h2>
+    <div class="kicker frag">Prompt engineering · the one skill that changes everything</div>
+    <h2 class="frag">Prompt it like you brief a junior: <span class="grad">R.A.C.E.</span></h2>
     <div class="race">
       <div class="step frag"><div class="L">R</div><h4>Role</h4><p>"Act as a CFO…"</p></div>
       <div class="step frag"><div class="L">A</div><h4>Action</h4><p>"Draft / summarise…"</p></div>
@@ -345,6 +376,19 @@
     </div>
   </section>
 
+  <!-- DATA SECURITY -->
+  <section class="slide" data-notes="THE credibility slide for a tech keynote. The real fear: 'If I paste a client balance sheet into ChatGPT, where does it go?' Answer it with the 4-layer model. Then the India gravity: DPDP Act 2023 makes a CA a Data Fiduciary; SEBI/UPSI rules apply for listed clients; ICAI confidentiality never pauses. Land it: 'The safest option is a tool built for this' — which sets up our product.">
+    <div class="kicker frag" style="color:var(--accent)">Your data, your control</div>
+    <h2 class="frag">"Where does my data go?" — <span class="grad">4 layers of protection</span></h2>
+    <div class="grid g2 mt">
+      <div class="card frag"><span class="ic">🏢</span><h4>Choose the right tier</h4><p>Enterprise / Team / API versions <b>don't train on your data</b> &amp; are encrypted. Free tools = practice data only.</p></div>
+      <div class="card frag"><span class="ic">🔕</span><h4>Turn training off</h4><p>Settings → Data Controls → off. Use <b>Temporary Chat</b> for anything sensitive.</p></div>
+      <div class="card frag"><span class="ic">🎭</span><h4>Mask &amp; minimise</h4><p>Strip PAN, Aadhaar, GSTIN, client names. Share the <b>structure</b>, not the identity.</p></div>
+      <div class="card frag"><span class="ic">🛡️</span><h4>Govern it</h4><p>Approved tools, access control, audit trail, and <b>data residency in India</b>.</p></div>
+    </div>
+    <p class="lead frag mt">Not optional: <b>DPDP Act 2023</b> (you're a Data Fiduciary) · <b>SEBI / UPSI</b> · <b>ICAI</b> confidentiality.</p>
+  </section>
+
   <!-- 14 HOW TO START TODAY -->
   <section class="slide" data-notes="This is the slide THEY asked for — make it dead simple. Walk through it slowly. 'You don't need to install anything. Open a browser on your phone right now.' Maybe have them do step 1-2 in the room.">
     <div class="kicker frag">Do this tonight ☕</div>
@@ -359,8 +403,8 @@
 
   <!-- LEVEL UP: CONCEPT -->
   <section class="slide" data-notes="Section shift — say 'Now I'll show you the upgrade that separates casual users from power users.' The key idea: every time you open ChatGPT fresh, you re-explain your style, your format, your rules. An AGENT is when you teach it ONCE and it remembers forever. No coding — you just write instructions in plain English. Two easy ways: a Custom GPT and a Perplexity Space.">
-    <div class="kicker frag" style="color:var(--accent2)">⚡ Level up</div>
-    <h2 class="frag">Stop re-explaining yourself.<br><span class="grad">Build your own assistant once.</span></h2>
+    <div class="kicker frag" style="color:var(--accent2)">⚡ Level up · chatbots are AI agents</div>
+    <h2 class="frag">A chatbot is just an <span class="grad">AI agent</span><br>with your rules baked in.</h2>
     <div class="vs frag mt">
       <div class="col myth"><h4 style="color:var(--warn)">😮‍💨 Every single time</h4><ul>
         <li>Re-type your format &amp; tone</li><li>Re-paste your templates</li>
@@ -404,6 +448,23 @@
     </div>
   </section>
 
+  <!-- REPORT DEMO: MIS / VARIANCE BOT -->
+  <section class="slide" data-notes="THE proof-it-works demo. This is a Custom GPT we built once; now we just paste any month's numbers and it returns a full MIS report. Read the sample data (blue), then the report (dark). Stress: built once, reused every month, in your exact format. This is what 'creating a custom agent to generate reports from sample data' looks like in practice.">
+    <div class="toolbar frag"><div class="logo" style="background:#3b3f4a">📊</div><div class="meta"><b>"MIS Variance Bot"</b><span>a Custom GPT — built once, run every month</span></div></div>
+    <h2 class="frag">Raw numbers in → <span class="grad">board-ready MIS report</span> out</h2>
+    <div class="chat">
+      <div class="bubble you frag"><div class="who">You paste this month's data</div>Revenue: budget 1000, actual 920. COGS: 600 / 655. Opex: 250 / 268. Generate my monthly MIS report.</div>
+      <div class="bubble ai frag"><div class="who">MIS Variance Bot replies</div>
+        <b>Executive summary:</b> Revenue 8% below budget; margins squeezed on both cost lines.
+        <ul><li><b>Revenue −₹80 (−8%):</b> demand softness — review pipeline &amp; collections.</li>
+        <li><b>COGS +₹55 (+9%):</b> input cost overrun — check vendor pricing.</li>
+        <li><b>Opex +₹18 (+7%):</b> overspend — flag discretionary spends.</li>
+        <li><b>EBITDA ₹-3 vs ₹150 budget:</b> the headline risk for the board.</li></ul>
+        <b>Actions:</b> 1) collections push 2) renegotiate top 3 vendors 3) freeze non-essential Opex.</div>
+    </div>
+    <p class="frag tiny mt">Built as a <b>Custom GPT</b> (or Perplexity Space). Same format, every month, in one click.</p>
+  </section>
+
   <!-- LEVEL UP: AGENT IDEAS -->
   <section class="slide" data-notes="Give them a menu of agents worth building, so they leave with ideas not just theory. Tell them: 'Pick ONE this month. Build it. Then you have a teammate that never forgets your rules.' Map each to the right tool.">
     <div class="kicker frag">📸 Pick one to build this month</div>
@@ -416,6 +477,23 @@
       <div class="card frag"><span class="ic">🤝</span><h4>Meeting Prep</h4><p>Topic → smart questions + risks to raise. <b>Custom GPT</b></p></div>
       <div class="card frag" style="border-style:dashed;display:grid;place-items:center"><p style="text-align:center">…your most-repeated task<br>goes here 👆</p></div>
     </div>
+  </section>
+
+  <!-- PRODUCT: INTERVIEW BOT -->
+  <section class="slide" data-notes="YOUR product — speak with pride and ownership. This is everything from today, productised and made secure. REPLACE [Product Name], the tagline, and the three feature lines with your real details before presenting. Tie it back to the 4 security layers: 'You don't have to manage layers 1-4 — we built that in.'">
+    <div class="kicker frag">Built by us · for you</div>
+    <h2 class="frag">Meet <span class="grad">[Your Product Name]</span></h2>
+    <p class="lead frag mt">An AI interview agent that screens &amp; interviews candidates — so you hire faster, fairer, and without the scheduling grind.</p>
+    <div class="grid g3 mt">
+      <div class="card frag"><span class="ic">🎯</span><h4>Screens at scale</h4><p>Interviews every candidate, 24/7, with consistent questions.</p></div>
+      <div class="card frag"><span class="ic">⚖️</span><h4>Fair &amp; structured</h4><p>Objective scoring, less bias, a clear audit trail.</p></div>
+      <div class="card frag"><span class="ic">📋</span><h4>Instant reports</h4><p>Ranked shortlist + a summary for every candidate.</p></div>
+    </div>
+    <div class="card frag mt" style="border-color:rgba(62,207,142,.5);background:rgba(62,207,142,.06)">
+      <h4 style="color:var(--accent3)">🔒 Secure by design</h4>
+      <p>Your data stays in your control — encrypted, India-hosted, and <b>never used to train public models.</b> The four security layers — handled for you.</p>
+    </div>
+    <p class="frag tiny mt">[ Replace the name, tagline &amp; the three feature lines with your real product details. ]</p>
   </section>
 
   <!-- 15 RECAP / PAYOFF (interactive) -->
